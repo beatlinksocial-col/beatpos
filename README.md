@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.png" alt="Logo de beatPOS" width="128" height="128"></p>
+<p align="center"><img src="logo.svg" alt="Logo de beatPOS" width="128" height="128"></p>
 
 <h1 align="center">beatPOS</h1>
 
