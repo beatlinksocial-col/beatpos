@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<!-- Logo de beatPOS: el vaso servido de la entrada de la app (espejo de PosIntroPainter en apps/flutter/packages/beatlink_pos). -->
+<defs>
+<linearGradient id="noche" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3F2193"/><stop offset="1" stop-color="#361F80"/></linearGradient>
+<radialGradient id="brillo"><stop offset="0" stop-color="#FF9A2E" stop-opacity=".3"/><stop offset="1" stop-color="#FF9A2E" stop-opacity="0"/></radialGradient>
+<linearGradient id="jugo" gradientUnits="userSpaceOnUse" x1="0" y1="104" x2="0" y2="318"><stop offset="0" stop-color="#FFC27A"/><stop offset="1" stop-color="#FF9A2E"/></linearGradient>
+<clipPath id="adentro"><path d="M127 58H273L256 318H144Z"/></clipPath>
+<filter id="sombra" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#000" flood-opacity=".35"/></filter>
+</defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#noche)" filter="url(#sombra)"/>
+<circle cx="512" cy="512" r="379" fill="url(#brillo)"/>
+<g transform="translate(512 512) scale(1.6938) translate(-200 -165)">
+<path d="M118 50H282L264 330H136Z" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".9" stroke-width="6" stroke-linejoin="round"/>
+<rect x="125" y="332" width="150" height="16" rx="8" fill="#fff" fill-opacity=".9"/>
+<g stroke-width="13"><path d="M246 -10L222 120L212 300" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"/>
+<g stroke="#FF9A2E"><line x1="244.5" y1="-2" x2="242.9" y2="7"/><line x1="239.4" y1="26" x2="237.8" y2="35"/><line x1="234.2" y1="54" x2="232.6" y2="63"/><line x1="229" y1="82" x2="227.4" y2="91"/></g></g>
+<g clip-path="url(#adentro)"><path d="M110 328 L110 105.6 L115 104.7 L120 103.8 L125 102.9 L130 102.2 L135 101.7 L140 101.4 L145 101.3 L150 101.4 L155 101.7 L160 102.2 L165 102.8 L170 103.4 L175 104.1 L180 104.7 L185 105.2 L190 105.6 L195 105.7 L200 105.7 L205 105.5 L210 105 L215 104.4 L220 103.7 L225 102.8 L230 102 L235 101.3 L240 100.6 L245 100.1 L250 99.8 L255 99.8 L260 100 L265 100.4 L270 101 L275 101.8 L280 102.7 L285 103.6 L290 104.6 L290 328Z" fill="url(#jugo)"/>
+<g fill="#fff" fill-opacity=".55"><circle cx="160" cy="290" r="4.5"/><circle cx="214" cy="300" r="3"/><circle cx="236" cy="262" r="5.5"/><circle cx="180" cy="240" r="3.5"/><circle cx="252" cy="205" r="4"/><circle cx="198" cy="190" r="6"/><circle cx="150" cy="168" r="3"/><circle cx="226" cy="150" r="4.5"/><circle cx="170" cy="128" r="5"/><circle cx="244" cy="122" r="3"/><circle cx="205" cy="270" r="3.5"/><circle cx="160" cy="215" r="4"/></g>
+<g fill="#FFF1DC"><circle cx="124" cy="105.1" r="7.5"/><circle cx="137" cy="103.5" r="8"/><circle cx="150" cy="103.4" r="8.5"/><circle cx="163" cy="104.5" r="9"/><circle cx="176" cy="106.2" r="9.4"/><circle cx="189" cy="107.5" r="9.8"/><circle cx="202" cy="107.6" r="10.1"/><circle cx="215" cy="106.4" r="10.4"/><circle cx="228" cy="104.4" r="10.6"/><circle cx="241" cy="102.5" r="10.8"/><circle cx="254" cy="101.8" r="10.9"/><circle cx="267" cy="102.6" r="11"/></g></g>
+<line x1="140" y1="78" x2="150" y2="290" stroke="#fff" stroke-opacity=".16" stroke-width="9" stroke-linecap="round"/>
+<circle cx="292" cy="66" r="34" fill="#FF9A2E" stroke="#1A0F45" stroke-width="5"/>
+<path d="M278 67L288 77L307 56" fill="none" stroke="#1A0F45" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
